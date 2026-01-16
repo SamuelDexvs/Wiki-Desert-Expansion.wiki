@@ -20,12 +20,12 @@ If the player enters **"Alien"** as their name when starting a new game, a speci
 **Rewards:**
 The player will start the game with **1,000g** and a bundle of rare items:
 
-| Icon | Item | Icon | Item |
-| :---: | :--- | :---: | :--- |
-| <img src="https://stardewvalleywiki.com/mediawiki/images/5/56/Prismatic_Shard.png" width="24"> | Prismatic Shard | <img src="https://stardewvalleywiki.com/mediawiki/images/a/a2/Dinosaur_Egg.png" width="24"> | Dinosaur Egg |
-| <img src="https://stardewvalleywiki.com/mediawiki/images/a/af/Treasure_Chest.png" width="24"> | Treasure Chest | <img src="https://stardewvalleywiki.com/mediawiki/images/0/09/Golden_Coconut.png" width="24"> | Golden Coconut |
-| <img src="https://stardewvalleywiki.com/mediawiki/images/2/22/Mushroom_Tree_Seed.png" width="24"> | Mushroom Tree Seed | <img src="https://stardewvalleywiki.com/mediawiki/images/7/7a/The_Diamond_Hunter.png" width="24"> | The Diamond Hunter |
-| <img src="https://stardewvalleywiki.com/mediawiki/images/e/e0/Friendship_101.png" width="24"> | Friendship 101 | <img src="https://stardewvalleywiki.com/mediawiki/images/d/df/Golden_Mystery_Box.png" width="24"> | Golden Mystery Box |
+| Item | Item |
+| :--- | :--- |
+| Prismatic Shard | Dinosaur Egg |
+| Treasure Chest | Golden Coconut |
+| Mushroom Tree Seed | The Diamond Hunter |
+| Friendship 101 | Golden Mystery Box |
 
 ---
 
@@ -40,6 +40,8 @@ Hidden in the vast sands of the Western Desert, there is a landmark consisting o
 
 * **Requirement:** Use a **Hoe** on the center tile.
 * **Reward:** <img src="https://i.imgur.com/CNoAQlF.png" width="24"> **Fire Sword**.
+
+---
 
 <div align="center">
 
