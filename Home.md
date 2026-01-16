@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/11AVEAr.png" width="250"> <br> Desert Expansion Wiki
+# <img src="https://i.imgur.com/KY2FsbH.png" width="250"> <br> Desert Expansion Wiki
 
 Welcome to the official documentation for the **Desert Expansion** mod.
 
