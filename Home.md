@@ -1,6 +1,8 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/mM9Ttt0.png" width="50"> <br> Kitchen
+# <img src="https://i.imgur.com" width="50"> <br> Kitchen
+
+[« Back to Main Page](Home)
 
 ---
 
@@ -12,23 +14,25 @@ Welcome to the **Kitchen** documentation. This page lists all recipes and cooked
 
 | Image | Name | Description | Ingredients |
 | :---: | :--- | :--- | :--- |
-| <img src="https://i.imgur.com/ZCsE1Iv.png" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="URL_OF_FRUIT_ICON" width="20"> [[Stardrop Fruit]] (1), <img src="URL_OF_MILK_ICON" width="20"> [[Milk]] (1) |
-| <img src="https://i.imgur.com/DU0a2hC.png" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="URL_OF_SUGAR_ICON" width="20"> [[Sugar]] (1), <img src="URL_OF_NUT_ICON" width="20"> [[Salted Nuts]] (1) |
-| <img src="https://i.imgur.com/hG3coCb.png" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="URL_OF_FLOUR_ICON" width="20"> [[Cactus Flour]] (1), <img src="URL_OF_WATER_ICON" width="20"> [[Water]] (1) |
-| <img src="https://i.imgur.com/sic94XY.png" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="URL_OF_EEL_ICON" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) |
+| <img src="https://i.imgur.com" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="https://mateusaquino.github.io" width="20"> [[Honey]] (2), <img src="https://mateusaquino.github.io" width="20"> [[Winter Root]] (1), <img src="https://mateusaquino.github.io" width="20"> [[Purple Mushroom]] (1) |
+| <img src="https://i.imgur.com" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="https://mateusaquino.github.io" width="20"> [[Honey]] (1), <img src="https://mateusaquino.github.io" width="20"> [[Purple Mushroom]] (1) |
+| <img src="https://i.imgur.com" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="https://mateusaquino.github.io" width="20"> [[Wheat Flour]] (1), <img src="https://mateusaquino.github.io" width="20"> [[Oil]] (1) |
+| <img src="https://i.imgur.com" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. | <img src="https://mateusaquino.github.io" width="20"> [[Eel]] (1), <img src="https://mateusaquino.github.io" width="20"> [[Oil]] (3) |
 
 ---
 
 ## Recipe Sources
-To keep it simple like your **Club** page, use bullet points here to detail where players can find these recipes:
+Recipes are learned through various means as you progress:
 
-*   **Stardrop Smoothie:** **Gus 6 Hearts**.
-*   **Midnight Snacks:** **Farming 6 Level**.
-*   **Desert Bread:** **Tourist Shop**.
-*   **Fried Calico Eel:** **Farming 3 Level**.
+*   **Stardrop Smoothie:** Reaches **6 Hearts** with **Gus**.
+*   **Midnight Snacks:** Reach **Farming Level 6**.
+*   **Desert Bread:** Reach **Farming Level 5**.
+*   **Fried Calico Eel:** Reach **Farming Level 3**.
 
 <div align="center">
 
-**[[Back to Home](https://github.com/SamuelDexvs/Wiki-Desert-Expansion/wiki)]**
+### [Foraging](Foraging) | [Weapons](Weapons) | [Craftables](Craftables)
+
+**[[Back to Home](https://github.com)]**
 
 </div>
