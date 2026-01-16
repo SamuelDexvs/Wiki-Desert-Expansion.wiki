@@ -5,52 +5,52 @@
 </div>
 
 > [!CAUTION]
-> **ALERTA DE SPOILERS:** Esta página contiene información sobre mecánicas ocultas, eventos raros y secretos del mod Desert Expansion. Si prefieres descubrirlos por tu cuenta, ¡deja de leer ahora!
+> **SPOILER ALERT:** This page contains information about hidden mechanics, easter eggs, and secret items within the Desert Expansion mod.
 
 ---
 
-## Secretos del Desierto
-Existen ciertos eventos y lugares que no aparecen en el mapa convencional. Estos requieren condiciones específicas para ser revelados.
+## Character Creation
+### The 'Alien' Name
+If the player enters **"Alien"** as their name when starting a new game, a special event is triggered. Upon spawning, the following message will appear on the screen:
 
-### Estatuas Ocultas
-Hay estatuas raras que solo reaccionan a objetos específicos en tu inventario.
+> *“A-rcadia L1ght Icarus E0n N3bula S!gnus”*
 
-| Estatua | Ubicación | Requisito | Recompensa |
-| :---: | :--- | :--- | :--- |
-| <img src="https://i.imgur.com/GVT6MH0.png" width="30"> | **Altar de Arena** | Ofrenda de Coco Dorado | Receta de Power Cell |
-| <img src="https://i.imgur.com/784fIU2.png" width="30"> | **Cueva del Eco** | Tocar la flauta a las 10:00 PM | Sombrero de Explorador |
+*(Note: The first letter of each word spells out **ALIENS**).*
+
+**Rewards:**
+The player will start the game with **1,000g** and a bundle of rare items:
+
+| Icon | Item | Icon | Item |
+| :---: | :--- | :---: | :--- |
+| <img src="https://stardewvalleywiki.com/mediawiki/images/5/56/Prismatic_Shard.png" width="24"> | Prismatic Shard | <img src="https://stardewvalleywiki.com/mediawiki/images/a/a2/Dinosaur_Egg.png" width="24"> | Dinosaur Egg |
+| <img src="https://stardewvalleywiki.com/mediawiki/images/a/af/Treasure_Chest.png" width="24"> | Treasure Chest | <img src="https://stardewvalleywiki.com/mediawiki/images/0/09/Golden_Coconut.png" width="24"> | Golden Coconut |
+| <img src="https://stardewvalleywiki.com/mediawiki/images/2/22/Mushroom_Tree_Seed.png" width="24"> | Mushroom Tree Seed | <img src="https://stardewvalleywiki.com/mediawiki/images/7/7a/The_Diamond_Hunter.png" width="24"> | The Diamond Hunter |
+| <img src="https://stardewvalleywiki.com/mediawiki/images/e/e0/Friendship_101.png" width="24"> | Friendship 101 | <img src="https://stardewvalleywiki.com/mediawiki/images/d/df/Golden_Mystery_Box.png" width="24"> | Golden Mystery Box |
 
 ---
 
-## El Club Secreto
-Para acceder al **Club** mencionado en la página principal, los jugadores deben seguir una serie de pasos similares a los de "El Sr. Qi".
+## Treasure Hunting
+### The Buried Fire Sword
+Hidden in the vast sands of the Western Desert, there is a landmark consisting of a small mountain with a hole in the center, surrounded by patches of grass.
 
-1. **La Nota Perdida:** Se encuentra excavando en los puntos de artefactos cerca del Oasis.
-2. **El Código:** Debes introducir una secuencia en la puerta trasera de la tienda de Sandy.
-3. **La Membresía:** Requiere entregar 10 [Desert Gems] al guardia.
+<div align="center">
+    <img src="https://i.imgur.com/XV8BcCl.png" width="400" alt="Treasure Location">
+    <br> <i>The location of the hidden treasure.</i>
+</div>
+
+* **Requirement:** Use a **Hoe** on the center tile (the hole/dark spot).
+* **Reward:** <img src="https://i.imgur.com/mK7pUkM.png" width="24"> **Fire Sword**.
 
 ---
 
 ## Easter Eggs
-Pequeños detalles curiosos que los desarrolladores han escondido en la expansión.
-
-* **El Cactus Parlante:** Si golpeas un cactus específico con un hacha 50 veces, te dará un diálogo único y desaparecerá.
-* **Referencia a Stardew:** En el borde sur del mapa, a veces se puede ver la silueta de un tren que no lleva a ninguna parte.
-
----
-
-## Notas Secretas
-Al igual que en el juego base, el Desert Expansion añade sus propias notas que puedes encontrar mientras recolectas recursos.
-
-| Nota # | Contenido |
-| :---: | :--- |
-| **#101** | *"Alguien olvidó una llave debajo de la alfombra del Club..."* |
-| **#102** | *"Cuando la luna esté roja, el Oasis cambiará de color."* |
+* **Strange Coded Message:** The message displayed during the "Alien" name trigger is believed to be a transmission from the Nebula system.
+* **Hidden Pathways:** Many players report seeing strange silhouettes near the mountain at night, hinting at further undiscovered locations.
 
 ---
 
 <div align="center">
 
-**[[Volver al Inicio](https://github.com/TU_USUARIO/TU_REPO/wiki/Home)]**
+**[[Back to Home](https://github.com/YOUR_USERNAME/YOUR_REPO/wiki)]**
 
 </div>
