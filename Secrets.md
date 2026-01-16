@@ -7,6 +7,8 @@
 > [!CAUTION]
 > **SPOILER ALERT:** This page contains information about hidden mechanics, easter eggs, and secret items within the Desert Expansion mod.
 
+
+
 ---
 
 ## Character Creation
