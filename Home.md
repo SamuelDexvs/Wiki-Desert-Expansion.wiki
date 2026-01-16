@@ -1,4 +1,4 @@
-# 🏜️ Desert Expansion Wiki
+# <img src="https://i.imgur.com/11AVEAr.png" width="40" align="center"> Desert Expansion Wiki
 
 Welcome to the official documentation for the **Desert Expansion** mod.
 
@@ -10,7 +10,7 @@ Welcome to the official documentation for the **Desert Expansion** mod.
 
 ---
 
-### 🌵 Recent Updates
+### 📝 Recent Updates
 * **New Locations:** Explore the hidden caves and desert ruins.
 * **Villagers:** Meet the new desert dwellers and build friendships.
 * **Weapons:** New gear specifically designed for sandstorms.
