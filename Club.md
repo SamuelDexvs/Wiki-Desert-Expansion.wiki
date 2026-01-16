@@ -38,14 +38,6 @@ If you win the coin toss, you will receive one of the following items at random:
 | Ancient Drum | Dino Egg | Tea Set |
 | Quality Bobber | Iridium Sprinkler | |
 
----
-
-## Trivia
-* The Tall Guy never reveals his true name, appearing only as a mysterious figure within the club's shadows.
-* The rewards list includes some of the rarest artifacts and minerals found in the Valley.
-
----
-
 <div align="center">
 
 **[[Back to Home](https://github.com/SamuelDexvs/Wiki-Desert-Expansion/wiki)]**
