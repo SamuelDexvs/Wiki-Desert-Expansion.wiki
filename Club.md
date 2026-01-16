@@ -12,7 +12,7 @@ The **Club** is an exclusive location in the Desert Expansion. Inside, players c
 Inside the club, you will find a **Tall Guy** who challenges players to a game of Heads or Tails.
 
 <div align="center">
-    <img src="https://i.imgur.com/tOggf1L.png" width="400" alt="The Tall Guy">
+    <img src="https://i.imgur.com/tOggf1L.png" width="120" alt="The Tall Guy">
     <br> <i>The Tall Guy offering a game of chance.</i>
 </div>
 
