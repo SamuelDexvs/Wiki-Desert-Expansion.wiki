@@ -14,10 +14,10 @@ Welcome to the **Kitchen** documentation. This page lists all recipes and cooked
 
 | Image | Name | Description | Ingredients |
 | :---: | :--- | :--- | :--- |
-| <img src="URL_OF_SMOOTHIE_IMG" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="URL_OF_FRUIT_ICON" width="20"> [[Stardrop Fruit]] (1), <img src="URL_OF_MILK_ICON" width="20"> [[Milk]] (1) |
-| <img src="URL_OF_SNACKS_IMG" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="URL_OF_SUGAR_ICON" width="20"> [[Sugar]] (1), <img src="URL_OF_NUT_ICON" width="20"> [[Salted Nuts]] (1) |
-| <img src="URL_OF_BREAD_IMG" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="URL_OF_FLOUR_ICON" width="20"> [[Cactus Flour]] (1), <img src="URL_OF_WATER_ICON" width="20"> [[Water]] (1) |
-| <img src="URL_OF_EEL_IMG" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="URL_OF_EEL_ICON" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) |
+| <img src="https://i.imgur.com/ZCsE1Iv.png" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="URL_OF_FRUIT_ICON" width="20"> [[Stardrop Fruit]] (1), <img src="URL_OF_MILK_ICON" width="20"> [[Milk]] (1) |
+| <img src="https://i.imgur.com/DU0a2hC.png" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="URL_OF_SUGAR_ICON" width="20"> [[Sugar]] (1), <img src="URL_OF_NUT_ICON" width="20"> [[Salted Nuts]] (1) |
+| <img src="https://i.imgur.com/hG3coCb.png" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="URL_OF_FLOUR_ICON" width="20"> [[Cactus Flour]] (1), <img src="URL_OF_WATER_ICON" width="20"> [[Water]] (1) |
+| <img src="https://i.imgur.com/sic94XY.png" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="URL_OF_EEL_ICON" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) |
 
 ---
 
