@@ -1,48 +1,56 @@
 <div align="center">
 
-# <img src="https://i.imgur.com" width="50"> <br> Locations
-
-[« Back to Main Page](Home)
-
----
-
-> [!CAUTION]
-> ### SPOILER ALERT
-> This page contains detailed information about new areas and endgame content. Proceed at your own risk.
+# <img src="https://i.imgur.com/GVT6MH0.png" width="50"> <br> Locations
 
 </div>
 
-## Overview
-The **Desert Expansion** introduces new explorable territories beyond the original boundaries. Each area features unique environmental mechanics, specific enemy spawns, and rewarding loot.
+The **Desert Expansion** introduces new explorable territories beyond the original boundaries. These areas feature unique environmental mechanics and challenging encounters.
+
+> [!CAUTION]
+> **SPOILER ALERT**
+> This page contains information regarding late-game areas and rewards.
 
 ---
 
-## Main Locations
+## Desert West
+A vast wasteland located to the west of the main desert. The terrain is open, making it difficult to avoid the powerful enemies that patrol the dunes.
 
-| Location | Description | Notable Features |
+* **Difficulty:** High
+* **Main Threat:** Strong enemy spawns
+
+---
+
+## Desert Final
+The furthest reaches of the desert. This area represents the ultimate challenge of the expansion. While the ground is filled with hidden riches, the density of hostile creatures is extremely high.
+
+* **Feature:** High resource density (Riches)
+* **Enemy Level:** Elite
+
+---
+
+## Desert Spring
+A peaceful oasis featuring a geothermal river. Unlike other areas, this location provides a safe haven for exhausted travelers.
+
+<div align="center">
+    <img src="https://via.placeholder.com" width="300" alt="Desert Spring">
+    <br> <i>The Hot River in Desert Spring.</i>
+</div>
+
+* **The Hot River:** Standing in the water will gradually regenerate your HP.
+* **Passive Inhabitants:** You will find Slimes here, but they are generally weak and should not pose a significant threat.
+
+---
+
+### Location Summary
+
+| Location | Primary Mechanic | Threat Level |
 | :--- | :--- | :--- |
-| **Desert West** | A vast wasteland located to the west of the main desert. | High-level enemies and expansive terrain. |
-| **Desert Final** | The furthest reaches of the desert. Rich in resources but heavily guarded. | Rare ores and dangerous elite mobs. |
-| **Desert Spring** | A peaceful oasis featuring a geothermal river. | Health regeneration over time and passive Slimes. |
-
----
-
-## Detailed Information
-
-### Desert West
-The Western expansion is designed for prepared adventurers. The terrain is open, making it difficult to avoid the **strong enemies** that patrol the dunes. It is recommended to bring high-tier food and upgraded weapons before venturing here.
-
-### Desert Final
-This area represents the ultimate challenge of the expansion. While the ground is filled with **hidden riches** and valuable materials, the density of hostile creatures is the highest in the mod. Survival is difficult without late-game equipment.
-
-### Desert Spring
-A stark contrast to the rest of the expansion. The main attraction is the **Hot River**, which grants a gradual HP regeneration effect while standing in the water. 
-*   **Safety Note:** Although Slimes inhabit this area, they are generally weak and pose little threat to experienced players.
-
----
+| **Desert West** | Open Combat | Very High |
+| **Desert Final** | Resource Farming | Dangerous |
+| **Desert Spring** | HP Regeneration | Low |
 
 <div align="center">
 
-### [[Secrets]] | [[Villagers]] | [[Quests]]
+**[[Back to Home](https://github.com/SamuelDexvs/Wiki-Desert-Expansion/wiki)]**
 
 </div>
