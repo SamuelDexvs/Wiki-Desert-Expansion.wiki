@@ -38,8 +38,8 @@ Hidden in the vast sands of the Western Desert, there is a landmark consisting o
     <br> <i>The location of the hidden treasure.</i>
 </div>
 
-* **Requirement:** Use a **Hoe** on the center tile (the hole/dark spot).
-* **Reward:** <img src="https://i.imgur.com/mK7pUkM.png" width="24"> **Fire Sword**.
+* **Requirement:** Use a **Hoe** on the center tile.
+* **Reward:** <img src="https://i.imgur.com/CNoAQlF.png" width="24"> **Fire Sword**.
 
 <div align="center">
 
