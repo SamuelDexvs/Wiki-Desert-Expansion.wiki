@@ -8,24 +8,19 @@
 
 </div>
 
-Welcome to the **Kitchen** documentation. This page lists all recipes and cooked items available in the **Desert Expansion** mod.
+## Cooked Items
 
-## Cooked Items Index
+The following table details every meal you can prepare using ingredients found within the mod's new areas. The ingredients column includes icons and names for clarity.
 
-The following table details every meal you can prepare using ingredients found within the mod's new areas.
-
-| Image | Name | Description | Ingredients | Energy / Health | Buffs | Duration | Recipe Source |
-| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| <img src="URL_OF_FRIED_EGG_IMAGE" width="30"> | **Fried Egg** | Fried egg in oil. | Egg (1) | 50 E / 22 S | N/A | N/A | Improved Farmhouse |
-| <img src="URL_OF_EXAMPLE_IMAGE" width="30"> | **Example Dish** | A sample description. | Milk (1) | 100 E / 40 S | Speed +1 | 3m | Pierre's Store |
+| Image | Name | Description | Ingredients |
+| :---: | :--- | :--- | :--- |
+| <img src="URL_OF_FRIED_EGG" width="35"> | **Fried Egg** | Fried egg in oil. | <img src="URL_OF_EGG_ICON" width="20"> [[Egg]] (1) |
+| <img src="YOUR_IMG_URL" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="YOUR_IMG_URL" width="20"> [[Stardrop Fruit]] (1), <img src="YOUR_IMG_URL" width="20"> [[Milk]] (1), etc. |
+| <img src="YOUR_IMG_URL" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="YOUR_IMG_URL" width="20"> [[Sugar]] (1), <img src="YOUR_IMG_URL" width="20"> [[Salted Nuts]] (1), etc. |
+| <img src="YOUR_IMG_URL" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="YOUR_IMG_URL" width="20"> [[Cactus Flour]] (1), <img src="YOUR_IMG_URL" width="20"> [[Water]] (1) |
+| <img src="YOUR_IMG_URL" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="YOUR_IMG_URL" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) |
 
 ---
-
-## Recipe Sources
-
-You can learn new recipes by upgrading your farmhouse, interacting with villagers, or finding secret notes.
-
-*   **Fried Egg:** Learned automatically when the **farmhouse** is upgraded.
 
 <div align="center">
 
