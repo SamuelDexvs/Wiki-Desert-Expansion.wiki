@@ -10,19 +10,21 @@
 
 ## Cooked Items
 
-The following table details every meal you can prepare using ingredients found within the mod's new areas. The ingredients column includes icons and names for clarity.
+This table lists all available food items, their effects, ingredients, and where to learn the recipe.
 
-| Image | Name | Description | Ingredients |
-| :---: | :--- | :--- | :--- |
-| <img src="URL_OF_FRIED_EGG" width="35"> | **Fried Egg** | Fried egg in oil. | <img src="URL_OF_EGG_ICON" width="20"> [[Egg]] (1) |
-| <img src="YOUR_IMG_URL" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="YOUR_IMG_URL" width="20"> [[Stardrop Fruit]] (1), <img src="YOUR_IMG_URL" width="20"> [[Milk]] (1), etc. |
-| <img src="YOUR_IMG_URL" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="YOUR_IMG_URL" width="20"> [[Sugar]] (1), <img src="YOUR_IMG_URL" width="20"> [[Salted Nuts]] (1), etc. |
-| <img src="YOUR_IMG_URL" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="YOUR_IMG_URL" width="20"> [[Cactus Flour]] (1), <img src="YOUR_IMG_URL" width="20"> [[Water]] (1) |
-| <img src="YOUR_IMG_URL" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="YOUR_IMG_URL" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) |
+| Image | Name | Description | Ingredients | Energy / Health | Buffs | Duration | Recipe Source |
+| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| <img src="URL_OF_FRIED_EGG_IMG" width="30"> | **Fried Egg** | Fried egg in oil. | <img src="URL_OF_EGG_ICON" width="20"> [[Egg]] (1) | 50 E / 22 S | N/A | N/A | Improved Farmhouse |
+| <img src="URL_OF_SMOOTHIE_IMG" width="30"> | **Stardrop Smoothie** | A cosmic smoothie. | <img src="URL_OF_FRUIT_ICON" width="20"> [[Stardrop Fruit]] (1), <img src="URL_OF_MILK_ICON" width="20"> [[Milk]] (1) | 250 E / 112 S | Max Energy +50 | 5m | Secret Note #3 |
+| <img src="URL_OF_SNACKS_IMG" width="30"> | **Midnight Snacks** | Sweet and salty bites. | <img src="URL_OF_SUGAR_ICON" width="20"> [[Sugar]] (1), <img src="URL_OF_NUT_ICON" width="20"> [[Salted Nuts]] (1) | 120 E / 54 S | N/A | N/A | Evelyn's Gift |
+| <img src="URL_OF_BREAD_IMG" width="30"> | **Desert Bread** | Flat bread with cactus flour. | <img src="URL_OF_FLOUR_ICON" width="20"> [[Cactus Flour]] (1), <img src="URL_OF_WATER_ICON" width="20"> [[Water]] (1) | 100 E / 45 S | Foraging +1 | 3m | Gus' Saloon |
+| <img src="URL_OF_EEL_IMG" width="30"> | **Fried Calico Eel** | Rare eel fried. | <img src="URL_OF_EEL_ICON" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) | 150 E / 67 S | Luck +1 | 4m | Willy's Shop |
 
 ---
 
 <div align="center">
+
+### [Foraging](Foraging) | [Weapons](Weapons) | [Craftables](Craftables)
 
 **[[Back to Home](https://github.com)]**
 
