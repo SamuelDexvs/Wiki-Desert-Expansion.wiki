@@ -2,8 +2,6 @@
 
 # <img src="https://i.imgur.com/mM9Ttt0.png" width="50"> <br> Kitchen
 
-[« Back to Main Page](Home)
-
 ---
 
 </div>
@@ -24,15 +22,12 @@ Welcome to the **Kitchen** documentation. This page lists all recipes and cooked
 ## Recipe Sources
 To keep it simple like your **Club** page, use bullet points here to detail where players can find these recipes:
 
-*   **Fried Egg:** Learned automatically when the **farmhouse** is upgraded.
-*   **Stardrop Smoothie:** Found in **Secret Note #3**.
-*   **Midnight Snacks:** **Evelyn's Gift** (Friendship event).
-*   **Desert Bread:** Purchase from **Gus' Saloon**.
-*   **Fried Calico Eel:** Purchase from **Willy's Fish Shop**.
+*   **Stardrop Smoothie:** **Gus 6 Hearts**.
+*   **Midnight Snacks:** **Farming 6 Level**.
+*   **Desert Bread:** **Tourist Shop**.
+*   **Fried Calico Eel:** **Farming 3 Level**.
 
 <div align="center">
-
-### [Foraging](Foraging) | [Weapons](Weapons) | [Craftables](Craftables)
 
 **[[Back to Home](https://github.com/SamuelDexvs/Wiki-Desert-Expansion/wiki)]**
 
