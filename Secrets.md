@@ -41,14 +41,6 @@ Hidden in the vast sands of the Western Desert, there is a landmark consisting o
 * **Requirement:** Use a **Hoe** on the center tile (the hole/dark spot).
 * **Reward:** <img src="https://i.imgur.com/mK7pUkM.png" width="24"> **Fire Sword**.
 
----
-
-## Easter Eggs
-* **Strange Coded Message:** The message displayed during the "Alien" name trigger is believed to be a transmission from the Nebula system.
-* **Hidden Pathways:** Many players report seeing strange silhouettes near the mountain at night, hinting at further undiscovered locations.
-
----
-
 <div align="center">
 
 **[[Back to Home](https://github.com/YOUR_USERNAME/YOUR_REPO/wiki)]**
