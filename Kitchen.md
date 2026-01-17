@@ -1,31 +1,39 @@
 <div align="center">
 
-# <img src="https://i.imgur.com" width="50"> <br> Kitchen
-
+# <img src="https://i.imgur.com/mM9Ttt0.png" width="50">
+# Kitchen
 [« Back to Main Page](Home)
 
 ---
 
 </div>
 
-## Cooked Items
+Welcome to the **Kitchen** documentation. This page lists all recipes and cooked items available in the **Desert Expansion** mod, along with their required ingredients.
 
-This table lists all available food items, their effects, ingredients, and where to learn the recipe.
+## Available Recipes
 
-| Image | Name | Description | Ingredients | Energy / Health | Buffs | Duration | Recipe Source |
-| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| <img src="URL_OF_FRIED_EGG_IMG" width="30"> | **Fried Egg** | Fried egg in oil. | <img src="URL_OF_EGG_ICON" width="20"> [[Egg]] (1) | 50 E / 22 S | N/A | N/A | Improved Farmhouse |
-| <img src="URL_OF_SMOOTHIE_IMG" width="30"> | **Stardrop Smoothie** | A cosmic smoothie. | <img src="URL_OF_FRUIT_ICON" width="20"> [[Stardrop Fruit]] (1), <img src="URL_OF_MILK_ICON" width="20"> [[Milk]] (1) | 250 E / 112 S | Max Energy +50 | 5m | Secret Note #3 |
-| <img src="URL_OF_SNACKS_IMG" width="30"> | **Midnight Snacks** | Sweet and salty bites. | <img src="URL_OF_SUGAR_ICON" width="20"> [[Sugar]] (1), <img src="URL_OF_NUT_ICON" width="20"> [[Salted Nuts]] (1) | 120 E / 54 S | N/A | N/A | Evelyn's Gift |
-| <img src="URL_OF_BREAD_IMG" width="30"> | **Desert Bread** | Flat bread with cactus flour. | <img src="URL_OF_FLOUR_ICON" width="20"> [[Cactus Flour]] (1), <img src="URL_OF_WATER_ICON" width="20"> [[Water]] (1) | 100 E / 45 S | Foraging +1 | 3m | Gus' Saloon |
-| <img src="URL_OF_EEL_IMG" width="30"> | **Fried Calico Eel** | Rare eel fried. | <img src="URL_OF_EEL_ICON" width="20"> [[Calico Eel]] (1), <img src="URL_OF_OIL_ICON" width="20"> [[Oil]] (1) | 150 E / 67 S | Luck +1 | 4m | Willy's Shop |
+| Image | Name | Description | Ingredients |
+| :---: | :--- | :--- | :--- |
+| <img src="https://i.imgur.com/ZCsE1Iv.png" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Honey.png" width="20"> **Honey** (2), <img src="https://stardewvalleywiki.com/mediawiki/images/1/11/Winter_Root.png" width="20"> **Winter Root** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png" width="20"> **Purple Mushroom** (1) |
+| <img src="https://i.imgur.com/DU0a2hC.png" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Honey.png" width="20"> **Honey** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png" width="20"> **Purple Mushroom** (1) |
+| <img src="https://i.imgur.com/hG3coCb.png" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="https://stardewvalleywiki.com/mediawiki/images/2/2c/Wheat_Flour.png" width="20"> **Wheat Flour** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (1) |
+| <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="https://stardewvalleywiki.com/mediawiki/images/9/91/Eel.png" width="20"> **Eel** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (3) |
 
 ---
+
+## Recipe Sources
+Recipes are learned through various means as you progress:
+
+*   **Stardrop Smoothie:** Reach **6 Hearts** with **Gus**.
+*   **Midnight Snacks:** Reach **Farming Level 6**.
+*   **Desert Bread:** Reach **Farming Level 5**.
+*   **Fried Calico Eel:** Reach **Farming Level 3**.
+
+<br>
 
 <div align="center">
 
 ### [Foraging](Foraging) | [Weapons](Weapons) | [Craftables](Craftables)
-
-**[[Back to Home](https://github.com)]**
+**[Back to Home](Home)**
 
 </div>
