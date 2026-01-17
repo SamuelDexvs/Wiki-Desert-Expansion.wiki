@@ -1,7 +1,7 @@
 <div align="center">
 
 # <img src="https://i.imgur.com/mM9Ttt0.png" width="50">
-# Kitchen
+# Consumables
 [« Back to Main Page](Home)
 
 ---
@@ -25,9 +25,9 @@ Welcome to the **Kitchen** documentation. This page lists all recipes and cooked
 Recipes are learned through various means as you progress:
 
 *   **Stardrop Smoothie:** Reach **6 Hearts** with **Gus**.
-*   **Midnight Snacks:** Reach **Farming Level 6**.
-*   **Desert Bread:** Reach **Farming Level 5**.
-*   **Fried Calico Eel:** Reach **Farming Level 3**.
+*   **Midnight Snacks:** <img src="https://stardewvalleywiki.com" width="20"> Reach **Farming Level 6**.
+*   **Desert Bread:** <img src="https://stardewvalleywiki.com" width="20"> Reach **Farming Level 5**.
+*   **Fried Calico Eel:** <img src="https://stardewvalleywiki.com" width="20"> Reach **Farming Level 3**.
 
 <br>
 
