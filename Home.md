@@ -12,11 +12,11 @@ Welcome to the official documentation for the **Desert Expansion** mod.
 | :---: | :---: | :---: |
 | <img src="https://i.imgur.com/GVT6MH0.png" width="35"> <br> **[[Locations]]** | <img src="https://i.imgur.com/7wi4G5V.png" width="35"> <br> **[[Secrets]]** | <img src="https://i.imgur.com/x2GSxD5.png" width="35"> <br> **[[Club]]** |
 
-### Consumables
+### Items
 
 | | | | | |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> <br> **[[Kitchen]]** | <img src="https://i.imgur.com/mK7pUkM.png" width="35"> <br> **[[Weapons]]** | <img src="https://i.imgur.com/9kzzTDa.png" width="35"> <br> **[[Foraging]]** | <img src="https://i.imgur.com/weTTUBW.png" width="35"> <br> **[[Power]]** | <img src="https://i.imgur.com/08gfuSi.png" width="35"> <br> **[[Craftables]]** |
+| <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> <br> **[[Consumables]]** | <img src="https://i.imgur.com/mK7pUkM.png" width="35"> <br> **[[Weapons]]** | <img src="https://i.imgur.com/9kzzTDa.png" width="35"> <br> **[[Foraging]]** | <img src="https://i.imgur.com/weTTUBW.png" width="35"> <br> **[[Power]]** | <img src="https://i.imgur.com/08gfuSi.png" width="35"> <br> **[[Craftables]]** |
 
 ### Social
 
