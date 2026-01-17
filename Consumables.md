@@ -29,6 +29,7 @@ Recipes are learned through various means as you progress:
 *   **Midnight Snacks:** <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/8/82/Farming_Skill_Icon.png/24px-Farming_Skill_Icon.png" width="20"> Reach **Farming Level 6**.
 *   **Desert Bread:** <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/8/82/Farming_Skill_Icon.png/24px-Farming_Skill_Icon.png" width="20"> Reach **Farming Level 5**.
 *   **Fried Calico Eel:** <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/8/82/Farming_Skill_Icon.png/24px-Farming_Skill_Icon.png" width="20"> Reach **Farming Level 3**.
+*   **Tequila:** Crafted from a **Cactus Fruit** in a **Cactus Distiller**.
 
 <br>
 
