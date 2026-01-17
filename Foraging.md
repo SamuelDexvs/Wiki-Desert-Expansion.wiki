@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/qDYnitJ.png" width="50">
+# <img src="https://i.imgur.com/9kzzTDa.png" width="50">
 # Foraging
 [« Back to Main Page](Home)
 
