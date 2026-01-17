@@ -1,39 +1,33 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/mM9Ttt0.png" width="50">
-# Kitchen
-[« Back to Main Page](Home)
+# <img src="https://i.imgur.com/KY2FsbH.png" width="250">
+# Desert Expansion Wiki
+Welcome to the official documentation for the **Desert Expansion** mod.
 
 ---
 
-</div>
+### Desert
 
-Welcome to the **Kitchen** documentation. This page lists all recipes and cooked items available in the **Desert Expansion** mod, along with their required ingredients.
+| | | |
+| :---: | :---: | :---: |
+| <img src="https://i.imgur.com/GVT6MH0.png" width="35"> <br> **[[Locations]]** | <img src="https://i.imgur.com/7wi4G5V.png" width="35"> <br> **[[Secrets]]** | <img src="https://i.imgur.com/x2GSxD5.png" width="35"> <br> **[[Club]]** |
 
-## Available Recipes
+### Items
 
-| Image | Name | Description | Ingredients |
-| :---: | :--- | :--- | :--- |
-| <img src="https://i.imgur.com/ZCsE1Iv.png" width="35"> | **Stardrop Smoothie** | A cosmic smoothie infused with stardrop essence. Refreshes body and soul. | <img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Honey.png" width="20"> **Honey** (2), <img src="https://stardewvalleywiki.com/mediawiki/images/1/11/Winter_Root.png" width="20"> **Winter Root** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png" width="20"> **Purple Mushroom** (1) |
-| <img src="https://i.imgur.com/DU0a2hC.png" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Honey.png" width="20"> **Honey** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png" width="20"> **Purple Mushroom** (1) |
-| <img src="https://i.imgur.com/hG3coCb.png" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="https://stardewvalleywiki.com/mediawiki/images/2/2c/Wheat_Flour.png" width="20"> **Wheat Flour** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (1) |
-| <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="https://stardewvalleywiki.com/mediawiki/images/9/91/Eel.png" width="20"> **Eel** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (3) |
+| | | | | |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> <br> **[[Kitchen]]** | <img src="https://i.imgur.com/mK7pUkM.png" width="35"> <br> **[[Weapons]]** | <img src="https://i.imgur.com/oXB4VUR.png" width="35"> <br> **[[Foraging]]** | <img src="https://i.imgur.com/weTTUBW.png" width="35"> <br> **[[Power]]** | <img src="https://i.imgur.com/08gfuSi.png" width="35"> <br> **[[Craftables]]** |
 
----
+### Social
 
-## Recipe Sources
-Recipes are learned through various means as you progress:
+| | |
+| :---: | :---: |
+| <img src="https://i.imgur.com/784fIU2.png" width="35"> <br> **[[Villagers]]** | <img src="https://i.imgur.com/5X8vlKK.png" width="35"> <br> **[[Quests]]** |
 
-*   **Stardrop Smoothie:** Reach **6 Hearts** with **Gus**.
-*   **Midnight Snacks:** Reach **Farming Level 6**.
-*   **Desert Bread:** Reach **Farming Level 5**.
-*   **Fried Calico Eel:** Reach **Farming Level 3**.
+### Visitors
 
-<br>
-
-<div align="center">
-
-### [Foraging](Foraging) | [Weapons](Weapons) | [Craftables](Craftables)
-**[Back to Home](Home)**
+| |
+| :---: |
+| <img src="https://i.imgur.com/8psTtTP.png" width="35"> <br> **[[Visitors]]** |
 
 </div>
