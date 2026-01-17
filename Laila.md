@@ -96,14 +96,4 @@ A sandstorm reveals a hidden chamber. Laila trusts you to enter with her.
 ### Ten Hearts  
 Laila gifts you the **Fist of Gold** after completing the Statue Event.
 
----
-
-## Quotes  
-
-> “The desert doesn’t forget. It just waits.”  
-> “You’re not like the others. That’s good.”  
-> “Some truths are buried for a reason.”
-
----
-
 </div>
