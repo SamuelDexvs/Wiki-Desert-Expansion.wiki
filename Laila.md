@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/e9zVFYe.png" width="100"><br>
+# <img src="https://i.imgur.com/rO7POFc.png" width="150"><br>
 # Laila
 
 ---
@@ -9,7 +9,7 @@
 **Lives In:** Calico Desert  
 **Address:** Oasis Outpost  
 **Family:** Unknown  
-**Marriage:** No  
+**Marriage:** Not Available  
 **Clinic Visit:** 18 Spring  
 **Loved Gifts:** Solar Bloom, Cactus Honey, Ancient Relic, Spicy Eel
 
@@ -22,21 +22,21 @@ Laila is a mysterious traveler who resides in the Oasis Outpost, deep within the
 
 ## Schedule  
 
-### Spring  
+### <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/9/9c/Spring.png/24px-Spring.png"> Spring  
 - **Mon–Fri:** Oasis Outpost, tending plants  
 - **Sat:** Visits the Statue Shrine  
 - **Sun:** Wanders dunes near Sandy’s shop  
 
-### Summer  
+### <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/8/85/Summer.png/24px-Summer.png"> Summer  
 - **Mon–Wed:** Oasis Outpost  
 - **Thu:** Desert cliffs (sunset meditation)  
 - **Fri–Sun:** Club lounge (evenings)  
 
-### Fall  
+### <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/5/5d/Fall.png/24px-Fall.png"> Fall  
 - **Weekdays:** Foraging near the ruins  
 - **Weekends:** Stargazing near the ancient arch  
 
-### Winter  
+### <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/a/a7/Winter.png/24px-Winter.png"> Winter  
 - **Daily:** Inside Oasis Outpost  
 - Occasionally visits Qi’s chamber
 
