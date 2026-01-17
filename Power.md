@@ -16,7 +16,7 @@
 
 <div align="center">
 
-### [Kitchen](Kitchen) | [Foraging](Foraging) | [Weapons](Weapons)  
+### [Consumables](Consumables) | [Foraging](Foraging) | [Weapons](Weapons)  
 **[Back to Home](Home)**
 
 </div>
