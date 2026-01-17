@@ -22,7 +22,7 @@ Welcome to the official documentation for the **Desert Expansion** mod.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="https://i.imgur.com/784fIU2.png" width="35"> <br> **[[Laila]]** | <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/4/44/Sandy.png/35px-Sandy.png" width="35"> <br> **[[Sandy]]** | <img src="https://stardewvalleywiki.com/mediawiki/images/thumb/6/6e/Mr_Qi.png/35px-Mr_Qi.png" width="35"> <br> **[[Qi]]** |
+| <img src="https://i.imgur.com/784fIU2.png" width="35"> <br> **[[Laila]]** | <img src="https://i.imgur.com/Uxd3YOd.png/35px-Sandy.png" width="35"> <br> **[[Sandy]]** | <img src="https://i.imgur.com/V0BJpl5.png/35px-Mr_Qi.png" width="35"> <br> **[[Qi]]** |
 
 | |
 | :---: |
