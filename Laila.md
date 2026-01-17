@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://i.imgur.com/rO7POFc.png" width="150"><br>
+# <img src="https://i.imgur.com/pDWqpW1.png" width="150"><br>
 # Laila
 
 ---
