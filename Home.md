@@ -12,7 +12,7 @@ Welcome to the official documentation for the **Desert Expansion** mod.
 | :---: | :---: | :---: |
 | <img src="https://i.imgur.com/GVT6MH0.png" width="35"> <br> **[[Locations]]** | <img src="https://i.imgur.com/7wi4G5V.png" width="35"> <br> **[[Secrets]]** | <img src="https://i.imgur.com/x2GSxD5.png" width="35"> <br> **[[Club]]** |
 
-### Items
+### Consumables
 
 | | | | | |
 | :---: | :---: | :---: | :---: | :---: |
