@@ -18,6 +18,7 @@ Welcome to the **Kitchen** documentation. This page lists all recipes and cooked
 | <img src="https://i.imgur.com/DU0a2hC.png" width="35"> | **Midnight Snacks** | Sweet and salty bites prepared for long nights of adventure. | <img src="https://stardewvalleywiki.com/mediawiki/images/c/c6/Honey.png" width="20"> **Honey** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/4/4b/Purple_Mushroom.png" width="20"> **Purple Mushroom** (1) |
 | <img src="https://i.imgur.com/hG3coCb.png" width="35"> | **Desert Bread** | Flat bread baked with cactus flour. Durable and ideal for long journeys. | <img src="https://stardewvalleywiki.com/mediawiki/images/2/2c/Wheat_Flour.png" width="20"> **Wheat Flour** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (1) |
 | <img src="https://i.imgur.com/mM9Ttt0.png" width="35"> | **Fried Calico Eel** | A rare eel fried with desert spices. Crispy outside, tender inside. | <img src="https://stardewvalleywiki.com/mediawiki/images/9/91/Eel.png" width="20"> **Eel** (1), <img src="https://stardewvalleywiki.com/mediawiki/images/0/06/Oil.png" width="20"> **Oil** (3) |
+| <img src="https://i.imgur.com" width="35"> | **Tequila** | A spicy tequila that makes you cry just by smelling it. | <img src="https://stardewvalleywiki.com" width="20"> Cactus Fruit (1) | Produced in **Cactus Distiller** |
 
 ---
 
