@@ -5,12 +5,10 @@
 
 ---
 
-**Birthday:** 21 Summer  
-**Lives In:** Calico Desert  
-**Address:** Oasis Outpost  
-**Family:** Unknown  
-**Marriage:** Not Available  
-**Clinic Visit:** 18 Spring  
+**Birthday:** 6 Summer  
+**Lives In:** The Desert  
+**Address:** Oasis    
+**Marriage:** No
 **Loved Gifts:** Solar Bloom, Cactus Honey, Ancient Relic, Spicy Eel
 
 ---
